@@ -4,7 +4,7 @@
 
 ### Query graph : advanced queries and graph traversal
 
-### show properties on the visualisation (graph BI)
+### Show properties on the visualisation (graph BI)
 
 ### create and modify nodes and relations without any cypher code
 
