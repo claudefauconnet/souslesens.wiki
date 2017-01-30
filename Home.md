@@ -1,4 +1,4 @@
-# Welcome to the souslesens wiki!
+# Welcome to the Souslesens wiki!
 ## Toutlesens
 ### Explore the graph from a specific node
 
