@@ -5,7 +5,7 @@
 
 ### Introduction 
 Les graphes sont le meilleur moyen de structurer les données complexes et fortement liées. Le problème est que lorsqu'un graphe contient plus de quelques noeuds et relations il devient vite incompréhensible visuellement. Le graphe est alors un trou noir informationnel. 
-Afin de résoudre ce problème, Souslesens en s'appuyant sur la très puissant  librairie d3.Js propose des visualisations variées et des requêtes de toutes sortes pour exploiter la richesse informationnelle de n'importe quel graphe (pour l'instant stocké dans Neo4j)
+Afin de résoudre ce problème, Souslesens en s'appuyant sur la très puissante  librairie d3.Js propose des visualisations variées et des requêtes de toutes sortes pour exploiter la richesse informationnelle de n'importe quel graphe (pour l'instant stocké dans Neo4j)
 
 
 exemples de graphes dans Souslesens(ces visualisations sont affichées à l'ouverture de Souslesens avant toute sélection)
