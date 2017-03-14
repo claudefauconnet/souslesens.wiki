@@ -9,7 +9,7 @@ Afin de résoudre ce problème, Souslesens en s'appuyant sur la très puissant  
 
 
 exemples de graphes dans Souslesens(ces visualisations sont affichées à l'ouverture de Souslesens avant toute sélection)
-![exemple de graphe 1](../blob/master/wikiImages/brocolis.png) ![exemple de graphe 2](/wikiImages/brocolis2.png)
+![exemple de graphe 1](https://github.com/claudefauconnet/souslesens/blob/master/wikiImages/brocolis.png) ![exemple de graphe 2](https://github.com/claudefauconnet/souslesens/blob/master/wikiImages/brocolis2.png)
 
 
 **-------------------------------EN TRAVAUX---------------------------------------**
