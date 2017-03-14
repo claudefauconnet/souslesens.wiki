@@ -11,7 +11,7 @@ Afin de résoudre ce problème, Souslesens en s'appuyant sur la très puissant  
 exemples de graphes dans Souslesens(ces visualisations sont affichées à l'ouverture de Souslesens avant toute sélection)
 ![exemple de graphe 1](https://github.com/claudefauconnet/souslesens/blob/master/wikiImages/brocolis.png) 
 ![exemple de graphe 2](https://github.com/claudefauconnet/souslesens/blob/master/wikiImages/brocolisAntiq.png)
-Remarques: les couleurs représentent le label principal de chaque noeud , les relations, bien que prises en compte dans le calcul du ForceGraph ne sont pas représentées.
+Remarques: les couleurs représentent le label principal de chaque noeud. Les relations, bien que prises en compte dans le calcul du ForceGraph ne sont pas représentées.
 L'analyse visuelle renseignent sur la structure du graphe : soit un graphe compact avec beaucoup de relations croisées, soit un grpahe avec des planètes relativement isolées entourées de sattelites est des planètes isolées ou avec très peu de satellites.
 Ce graphe global est explorable plus profondément (voir advanced search -> find patterns)
 
