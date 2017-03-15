@@ -12,6 +12,7 @@ exemples de graphes dans Souslesens(ces visualisations sont affichées à l'ouve
 
 
 ![exemple de graphe 1](https://github.com/claudefauconnet/souslesens/blob/master/wikiImages/brocolis.png)
+
 ![exemple de graphe 2](https://github.com/claudefauconnet/souslesens/blob/master/wikiImages/brocolisAntiq.png)
 
 _Remarques:_ les couleurs représentent le label principal de chaque noeud. Les relations, bien que prises en compte dans le calcul du ForceGraph ne sont pas représentées.
