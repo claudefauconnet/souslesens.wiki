@@ -7,7 +7,7 @@
 
 Souslesens est composée de plusieurs modules basé sur des applications opensource permettant de valoriser les données par l'utilisation:
 * des technologies manipulant des **graphes ** 
-  *stockage dans **Neo4j** : module d'import CSV et MongoDB (extensible à tout SGBD relationnel) et API complete CRUD
+  * stockage dans **Neo4j** : module d'import CSV et MongoDB (extensible à tout SGBD relationnel) et API complete CRUD
   * visualisation de graphe **visjs**
 * des technologies sémantiques
  *moteur de recherche avancé (ElasticSearch)
