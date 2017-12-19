@@ -9,9 +9,9 @@ Souslesens est composée de plusieurs modules basé sur des applications opensou
 * des technologies manipulant des **graphes ** 
   * stockage dans **Neo4j** : module d'import CSV et MongoDB (extensible à tout SGBD relationnel) et API complete CRUD
   * visualisation de graphe **visjs**
-* des technologies sémantiques
- *moteur de recherche avancé (ElasticSearch)
-* des api permettant de faciliter l'intégration du **web sémantique** et des **linked data** dans les applications de recherche(classifiers) et de graphe (transformation rdf vers graphe)
+* des **technologies sémantiques**
+ * moteur de recherche avancé (ElasticSearch
+ * des api permettant de faciliter l'intégration du **web sémantique** et des **linked data** dans les applications de recherche(classifiers) et de graphe (transformation rdf vers graphe)
 
 
 
