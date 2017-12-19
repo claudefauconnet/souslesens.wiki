@@ -4,36 +4,10 @@
 
 
 ### Introduction 
-Les graphes sont le meilleur moyen de structurer les données complexes et fortement liées. Le problème est que lorsqu'un graphe contient plus de quelques noeuds et relations il devient vite incompréhensible visuellement. Le graphe est alors un trou noir informationnel. 
-Afin de résoudre ce problème, Souslesens en s'appuyant sur la très puissante  librairie d3.Js propose des visualisations variées et des requêtes de toutes sortes pour exploiter la richesse informationnelle de n'importe quel graphe (pour l'instant stocké dans Neo4j)
+Les graphes sont le meilleur moyen de digitaliser la connaissance car ils permettent de structurer la réalité d'un domaine de connaissance  (ontologie) en conservant sa complexité  contrairement aux bases de données traditionnelles qui nécessite de schématiser le réel dans des modèles figés et très réducteurs. Ces derniers modèles sont très efficaces pour "opérer", par exemple un logiciel de gestion de bibliothèque ou de gestion financière mais pas du tout pour  "penser"  en utilisant les données structurées( ou non) 
 
-
-exemples de graphes dans Souslesens(ces visualisations sont affichées à l'ouverture de Souslesens avant toute sélection)
-
-
-![exemple de graphe 1](https://github.com/claudefauconnet/souslesens/raw/master/wikiImages/brocolis.png)
-
-![exemple de graphe 2](https://github.com/claudefauconnet/souslesens/raw/master/wikiImages/brocolisAntiq.png)
-
-_Remarques:_ les couleurs représentent le label principal de chaque noeud. Les relations, bien que prises en compte dans le calcul du ForceGraph ne sont pas représentées.
-L'analyse visuelle renseigne sur la structure du graphe : soit un graphe compact avec beaucoup de relations croisées, soit un grpahe avec des planètes relativement isolées entourées de sattelites est des planètes isolées ou avec très peu de satellites.
-Ce graphe global est explorable plus profondément (voir advanced search -> find patterns)
-
-[[https://github.com/claudefauconnet/souslesens/blob/master/wikiImages/graphPattern.PNG]]
+En revanche  Le défaut d'un graphe c'est qu'il devient très vite incompréhensible du fait qu'il comporte de nombreuses relations différentes entre des nœuds eux-mêmes de nature différente.
+Il faut donc pouvoir "projeter" dynamiquement le graphe sur des vues que l'oeil puisse appréhender. c'est ce que j'essaie de faire dans cet outil en m'appuyant sur des librairie java-script de visualisation de données , et avec une interface web qui se veut le plus simple, la plus complète fonctionnellement et la plus performante
 
 
 
-
-**-------------------------------EN TRAVAUX---------------------------------------**
-### Explore the graph from a specific node
-
-### Query graph : advanced queries and graph traversal
-
-### Show properties on the visualisation (graph BI)
-
-### create and modify nodes and relations without any cypher code
-
-##Admin
-
-### import form MongoDB collection to Neo4j (nodes and relations)
-### import and export nodes and relations from a Neo4j DB to another
